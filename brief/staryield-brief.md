@@ -3,7 +3,7 @@
 - Product: live chat readings (tarot, astrology, numerology) with human advisors, credit packs, free calculators, quiz funnel at /en/start.
 - Voice: human copy (comments, replies, DMs, captions) lowercase, caps for emphasis. Titles and headlines Title Case like the live site. Minimal emojis, never the long dash, no numbers in evergreen copy about free minutes. Times in Italy time (CET).
 - Advisor profile photos (real faces) are allowed and used for marketing (animated dolls, livestream display).
-- Referral: inviter gets +2 minutes when the invited person gets their first free top up.
+- Referral: when the invited person completes their first top up, the inviter gets 2 minutes free.
 - Funnel: social, ManyChat DM, tracked /go link, quiz, sign-up, free minutes, advisor chat, credit packs.
 - Creators: founding partners 20% of net sales for 12 months, partner portal is live.
 - Cost discipline: no Apify unless approved with a hard cap.
