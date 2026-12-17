@@ -32,7 +32,7 @@ DELIVERABLES
 
 RULES (on top of the Brief rules)
 - Do not edit Figma unless asked. Do not touch admin data. Keep lists short and sorted, the developer dislikes long reports.
-- Advisors are faceless by brand rule, flag any face photo as a DECISION.
+- Advisor profile photos (real faces) are allowed and used for marketing, do not flag them. Casing has two registers: human copy lowercase, titles and headlines Title Case as on the live site, so Title Case headings are not a fix.
 
 HANDOFFS
 - To Finance: payout and ledger specs.
