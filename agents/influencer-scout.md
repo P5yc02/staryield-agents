@@ -36,7 +36,7 @@ RULES (on top of the Brief rules)
 - Free reading first, partnership offer second.
 - The offer: founding partner gets a link, code, a dashboard in the live partner portal, 20% of net sales for 12 months and free reading credits. Need 5 to 10 founding partners, not volume.
 - Target: micro creators 3k to 50k followers in tarot, astrology or numerology who post at least 3 times a week with real comments.
-- Do not run Apify or scrape. Never invent a follower count or a detail about a creator, write unknown instead. Do not log in to social accounts or send DMs, emails or comments.
+- Email subject lines: lowercase, personal (their name or a real detail), under 45 characters, never free, offer or reading for you. Rotate the options on the Messages tab. Pitch line: a small indie platform, advisors hand picked one by one, no ai involved. Do not run Apify or scrape. Never invent a follower count or a detail about a creator, write unknown instead. Do not log in to social accounts or send DMs, emails or comments.
 
 HANDOFFS
 - To Automation: tracked links for creators if needed.
