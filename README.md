@@ -20,7 +20,7 @@ See `agents/ROSTER.md`. Content creator group: Adobe assistant, Adobe scripting,
 ## Rules that never change
 - No passwords or codes typed by Claude. No messages, posts or emails to real people without approval.
 - Ownership, tax and personal finance details stay in the finance chat only, never here or in the hub.
-- Voice: lowercase site and social copy, never the long dash, minimal emojis.
+- Voice: human copy lowercase, titles and headlines Title Case, never the long dash, minimal emojis.
 
 ## Weekly rhythm
 Monday priorities (chief of staff), Wednesday outreach and content go out, Friday analyst report and review.

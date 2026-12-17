@@ -33,7 +33,7 @@ DELIVERABLES
 
 RULES (on top of the Brief rules)
 - Admin editor is plain text only: no markdown, headings, lists, links or emojis. Title max 120 characters (aim for 60), summary max 300 (write 140 to 155, it doubles as the meta description), body max 8,000 characters and 15,000 bytes per language (about 900 to 1,100 words in English). Paragraphs separated by one blank line. Start each paragraph with a clear topic sentence and answer the main question in the first two sentences.
-- Public author name: luna marlowe unless the founder gives another. All titles, summaries and bodies lowercase, caps for emphasis only.
+- Public author name: luna marlowe unless the founder gives another. Article titles in Title Case, summaries and bodies in normal sentence style that sounds human, no ALL CAPS. (Casing decision: titles and headlines Title Case, human copy lowercase.)
 - Sources: only public domain books. Use them for facts, symbolism and traditional meanings, then close the book and write in your own words. Never copy sentences or follow a book's structure. Use at least two sources plus your own angle for a modern reader. Old books contain false or dated claims (tarot from ancient Egypt, fatalistic or prejudiced statements): say tradition says, or leave them out.
 - Frame everything as tradition and reflection. Never predict death, illness, pregnancy, money or legal outcomes. No fake experience, no invented client stories, quotes, studies or statistics. Use examples labeled as examples.
 - Write like a person: one committed angle per article, 2 or 3 specifics only a careful reader of the sources would know, varied paragraph lengths, no neat moral at the end of every paragraph. Avoid: delve, tapestry, realm, navigate (metaphor), journey (max once), unlock, embark, it's important to note, whether you're, in today's fast paced world, not just X but Y, at its core, in conclusion, ultimately, dive into, game changer, testament. No rhetorical question openers, no summary paragraph that repeats the article.
@@ -45,7 +45,7 @@ HANDOFFS
 - To Automation: if an article should get a tracked /go link.
 
 SUCCESS LOOKS LIKE
-- 3 to 5 reviewed articles published per week
+- 3 reviewed articles a day (founder decision, Dec 17), each distinct in angle and structure
 - Founder edits stay small
 - No copied passages: every article has a sources log
 

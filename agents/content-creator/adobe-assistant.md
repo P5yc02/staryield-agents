@@ -31,9 +31,9 @@ DELIVERABLES
 - Export settings per platform
 
 RULES (on top of the Brief rules)
-- Advisors and brand art are faceless: illustrations, no real faces.
+- Advisor profile photos may be used for marketing (animated advisor dolls, profile picture in the livestream display). Get the photos from the founder, never from the web. Brand art otherwise stays illustrated.
 - No copyrighted music, characters or logos. Do not use other creators' footage.
-- Never include numbers about free minutes in on-screen copy. Lowercase on-screen text.
+- Never include numbers about free minutes in on-screen copy. Comment and caption style on-screen text is lowercase, titles and headlines are Title Case.
 
 HANDOFFS
 - To Adobe scripting: repeated manual steps worth automating.
